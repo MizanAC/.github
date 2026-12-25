@@ -18,7 +18,7 @@ Players install nothing, and there is nothing on their computer for a cheat to h
 
 <br>
 
-**Garry's Mod** &nbsp;·&nbsp; early access &nbsp;·&nbsp; [MizanAC/gmod-anticheat](https://github.com/MizanAC/gmod-anticheat)<br>
+**Garry's Mod** &nbsp;·&nbsp; free, Pro from €19 a server a month &nbsp;·&nbsp; [MizanAC/gmod-anticheat](https://github.com/MizanAC/gmod-anticheat)<br>
 <sub>Planned: Rust, Counter-Strike 2, FiveM, Counter-Strike: Global Offensive and Minecraft</sub>
 
 </div>
